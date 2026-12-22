@@ -1,10 +1,17 @@
 # Bonjour, moi c'est Alex 👋
 
-Développeur web en France. Je crée des applications web, des outils pour Windows et des assistants IA, le plus souvent en français.
+**Concepteur développeur d'applications** en France.
+
+J'aime concevoir des projets personnels sur mon temps libre. Beaucoup naissent d'un besoin concret : quand il me manque un outil, je le crée. Vous trouverez donc ici des applications web, des utilitaires pour Windows, des applications mobiles et des assistants IA, le plus souvent en français.
 
 🌐 [salutalex.fr](https://salutalex.fr) · 📬 [Mon portfolio en forme de boîte mail](https://aleex-le-dev.github.io/Portfolio-Boite-Mail/)
 
-## À essayer tout de suite
+## 🎓 Formation
+
+- **Concepteur développeur d'applications** (CDA), niveau bac +3/4
+- **Développeur web**, niveau bac +2
+
+## 🚀 À essayer tout de suite
 
 | Projet | En bref |
 |---|---|
@@ -12,7 +19,7 @@ Développeur web en France. Je crée des applications web, des outils pour Windo
 | [**CinéRadar**](https://pandou.salutalex.fr) · [code](https://github.com/aleex-le-dev/cineradar) | Trouve des films et séries proches de ceux que vous aimez |
 | [**Futuro Budget**](https://budget.salutalex.fr) · [code](https://github.com/aleex-le-dev/Futuro-Budget-App) | Prévoit ce qu'il vous restera à la fin du mois |
 
-## À installer
+## 🧰 Des outils nés d'un besoin
 
 - 🛠️ [**Alex Toolkit**](https://github.com/aleex-le-dev/Alex-Toolkit---Toolbox-for-Windows) : diagnostiquer, réparer et nettoyer Windows 10 et 11
 - 🗑️ [**Delete All Gemini Chats**](https://github.com/aleex-le-dev/delete-all-gemini-chats) : supprimer toutes ses conversations Gemini d'un coup
@@ -21,7 +28,7 @@ Développeur web en France. Je crée des applications web, des outils pour Windo
 - 🤖 JARVIS, assistant vocal IA : [Windows](https://github.com/aleex-le-dev/JARVIS-Windows) · [Linux](https://github.com/aleex-le-dev/JARVIS-Linux)
 - 🎬 [**AlexFlix**](https://github.com/aleex-le-dev/AlexFlix) : sa vidéothèque Freebox avec une interface à la Netflix
 
-## Technologies
+## 💻 Technologies
 
 TypeScript · JavaScript · React · Next.js · Node.js · Tailwind CSS · Python · Kotlin · C#
 
