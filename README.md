@@ -4,7 +4,7 @@
 
 J'aime concevoir des projets personnels sur mon temps libre. Beaucoup naissent d'un besoin concret : quand il me manque un outil, je le crée. Vous trouverez donc ici des applications web, des utilitaires pour Windows, des applications mobiles et des assistants IA, le plus souvent en français.
 
-🌐 [salutalex.fr](https://salutalex.fr) · 📬 [Mon portfolio en forme de boîte mail](https://aleex-le-dev.github.io/Portfolio-Boite-Mail/)
+🌐 [salutalex.fr](https://salutalex.fr)
 
 ## 🎓 Diplômes
 
