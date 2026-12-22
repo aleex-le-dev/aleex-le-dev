@@ -6,7 +6,7 @@ J'aime concevoir des projets personnels sur mon temps libre. Beaucoup naissent d
 
 🌐 [salutalex.fr](https://salutalex.fr) · 📬 [Mon portfolio en forme de boîte mail](https://aleex-le-dev.github.io/Portfolio-Boite-Mail/)
 
-## 🎓 Formation
+## 🎓 Diplômes
 
 - **Concepteur développeur d'applications** (CDA), niveau bac +3/4
 - **Développeur web**, niveau bac +2
