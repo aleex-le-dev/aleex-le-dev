@@ -18,7 +18,7 @@ J'aime concevoir des projets personnels sur mon temps libre. Beaucoup naissent d
 | [**Envers**](https://aleex-le-dev.github.io/envers/) · [code](https://github.com/aleex-le-dev/envers) | Un langage de calcul à double sens : modifiez le résultat, il retrouve les hypothèses |
 | [**CinéRadar**](https://pandou.salutalex.fr) · [code](https://github.com/aleex-le-dev/cineradar) | Trouve des films et séries proches de ceux que vous aimez |
 | [**Futuro Budget**](https://budget.salutalex.fr) · [code](https://github.com/aleex-le-dev/Futuro-Budget-App) | Prévoit ce qu'il vous restera à la fin du mois |
-| [**AlexFlix**](https://netflix.salutalex.fr) · [code](https://github.com/aleex-le-dev/AlexFlix) | Ma vidéothèque Freebox avec une interface à la Netflix (accès privé, protégé par un code) |
+| [**Alex Drive**](https://netflix.salutalex.fr) · [code](https://github.com/aleex-le-dev/alex-drive) | Ma vidéothèque Freebox avec une interface à la Netflix (accès privé, protégé par un code) |
 
 ## 🧰 Des outils nés d'un besoin
 
