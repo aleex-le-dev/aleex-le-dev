@@ -9,8 +9,6 @@ Développeur web en France. Je crée des applications web, des outils pour Windo
 | Projet | En bref |
 |---|---|
 | [**Envers**](https://aleex-le-dev.github.io/envers/) · [code](https://github.com/aleex-le-dev/envers) | Un langage de calcul à double sens : modifiez le résultat, il retrouve les hypothèses |
-| [**Globe**](https://aleex-le-dev.github.io/globe/) · [code](https://github.com/aleex-le-dev/globe) | La Terre en 3D dans le navigateur |
-| [**JobCockpit**](https://aleex-le-dev.github.io/JobCockpit/) · [code](https://github.com/aleex-le-dev/JobCockpit) | Prépare vos recherches d'emploi sur 18 sites français |
 | [**CinéRadar**](https://pandou.salutalex.fr) · [code](https://github.com/aleex-le-dev/cineradar) | Trouve des films et séries proches de ceux que vous aimez |
 | [**Futuro Budget**](https://budget.salutalex.fr) · [code](https://github.com/aleex-le-dev/Futuro-Budget-App) | Prévoit ce qu'il vous restera à la fin du mois |
 
