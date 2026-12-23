@@ -6,7 +6,7 @@ HERO = {
     "mot": "SALUT ALEX",
     "phrase": ["Quand il me manque un outil,", "je le crée."],
     "bandeau": ["Applications web", "Utilitaires Windows", "Applications mobiles",
-                "Assistants IA", "Extensions Chrome", "Made in France"],
+                "Scripts pratiques", "Made in France"],
 }
 
 A_PROPOS = {
@@ -96,42 +96,6 @@ PROJETS = [
         "...#..#.....",
         "......#.....",
         "......#....."]},
-    {"slug": "t9", "nom": "T9 Autocorrect", "genre": "Extension IA", "techno": "Chrome", "picto": [
-        "....##......",
-        "...#..#.....",
-        "...#..#.....",
-        "..######....",
-        "..#....#....",
-        "..#....#....",
-        "............",
-        "..........##",
-        ".......#.##.",
-        "#######.##..",
-        "............"]},
-    {"slug": "jarvis-windows", "nom": "JARVIS Windows", "genre": "Assistant vocal", "techno": "IA", "picto": [
-        "....####....",
-        "..##....##..",
-        ".#........#.",
-        ".#..####..#.",
-        "#..######..#",
-        "#..######..#",
-        "#..######..#",
-        ".#..####..#.",
-        ".#........#.",
-        "..##....##..",
-        "....####...."]},
-    {"slug": "jarvis-linux", "nom": "JARVIS Linux", "genre": "Assistant vocal", "techno": "Python", "picto": [
-        "############",
-        "#..........#",
-        "#.#........#",
-        "#..#.......#",
-        "#...#......#",
-        "#..#.......#",
-        "#.#..####..#",
-        "#..........#",
-        "############",
-        "............",
-        "..########.."]},
 ]
 
 # (nom, fichier de scripts/icons ou None pour écrire le nom court)
